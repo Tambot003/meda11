@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIBE Drinks – Taste the Moment</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">VIBE<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Drinks</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#products" class="btn btn-nav">Shop Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag">Premium Craft Beverages</p>
+      <h1>Taste the<br /><span class="gradient-text">Moment</span></h1>
+      <p class="hero-sub">Bold flavours. Natural ingredients. Zero compromise.<br />Crafted for those who live vibrantly.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Explore Drinks</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="can-stack">
+        <div class="can can-1"><div class="can-label">CITRUS<br/>BURST</div></div>
+        <div class="can can-2"><div class="can-label">BERRY<br/>BLISS</div></div>
+        <div class="can can-3"><div class="can-label">MANGO<br/>WAVE</div></div>
+      </div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><h2>12+</h2><p>Unique Flavours</p></div>
+    <div class="stat"><h2>100%</h2><p>Natural Ingredients</p></div>
+    <div class="stat"><h2>50k+</h2><p>Happy Customers</p></div>
+    <div class="stat"><h2>0g</h2><p>Artificial Sugar</p></div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="section-header">
+      <p class="section-tag">Our Collection</p>
+      <h2>Find Your Vibe</h2>
+      <p>Every can is a new adventure. Pick your flavour.</p>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="sparkling">Sparkling</button>
+      <button class="filter-btn" data-filter="still">Still</button>
+      <button class="filter-btn" data-filter="energy">Energy</button>
+    </div>
+    <div class="product-grid">
+      <div class="product-card" data-category="sparkling">
+        <div class="product-img" style="background: linear-gradient(135deg,#f7971e,#ffd200)">
+          <div class="product-can" style="background:linear-gradient(180deg,#f7971e,#ffd200)"><span>CITRUS<br/>BURST</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-sparkling">Sparkling</span>
+          <h3>Citrus Burst</h3>
+          <p>Zesty lemon &amp; orange with a fizzy kick. Refreshing from the first sip.</p>
+          <div class="product-footer">
+            <span class="price">$3.49</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="sparkling">
+        <div class="product-img" style="background: linear-gradient(135deg,#c94b4b,#4b134f)">
+          <div class="product-can" style="background:linear-gradient(180deg,#c94b4b,#4b134f)"><span>BERRY<br/>BLISS</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-sparkling">Sparkling</span>
+          <h3>Berry Bliss</h3>
+          <p>Mixed berries with a hint of hibiscus. Naturally vibrant, naturally delicious.</p>
+          <div class="product-footer">
+            <span class="price">$3.49</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="still">
+        <div class="product-img" style="background: linear-gradient(135deg,#11998e,#38ef7d)">
+          <div class="product-can" style="background:linear-gradient(180deg,#11998e,#38ef7d)"><span>MANGO<br/>WAVE</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-still">Still</span>
+          <h3>Mango Wave</h3>
+          <p>Tropical mango with coconut water base. Stay hydrated, stay tropical.</p>
+          <div class="product-footer">
+            <span class="price">$3.99</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="energy">
+        <div class="product-img" style="background: linear-gradient(135deg,#0f0c29,#302b63,#24243e)">
+          <div class="product-can" style="background:linear-gradient(180deg,#302b63,#24243e)"><span>NIGHT<br/>PULSE</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-energy">Energy</span>
+          <h3>Night Pulse</h3>
+          <p>Natural caffeine from green tea &amp; guarana. Clean energy, zero crash.</p>
+          <div class="product-footer">
+            <span class="price">$4.49</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="still">
+        <div class="product-img" style="background: linear-gradient(135deg,#43cea2,#185a9d)">
+          <div class="product-can" style="background:linear-gradient(180deg,#43cea2,#185a9d)"><span>MINT<br/>COOL</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-still">Still</span>
+          <h3>Mint Cool</h3>
+          <p>Cucumber &amp; fresh mint with spring water. The ultimate cool-down drink.</p>
+          <div class="product-footer">
+            <span class="price">$3.99</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="energy">
+        <div class="product-img" style="background: linear-gradient(135deg,#f953c6,#b91d73)">
+          <div class="product-can" style="background:linear-gradient(180deg,#f953c6,#b91d73)"><span>ROSE<br/>RUSH</span></div>
+        </div>
+        <div class="product-info">
+          <span class="badge badge-energy">Energy</span>
+          <h3>Rose Rush</h3>
+          <p>Rose water, lychee &amp; natural caffeine. Beautiful energy for beautiful days.</p>
+          <div class="product-footer">
+            <span class="price">$4.49</span>
+            <button class="btn btn-sm" onclick="addToCart(this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-visual">
+      <div class="about-blob"></div>
+      <div class="about-cards">
+        <div class="about-card">🌿 <strong>100% Natural</strong></div>
+        <div class="about-card">♻️ <strong>Eco Packaging</strong></div>
+        <div class="about-card">🔬 <strong>Lab Tested</strong></div>
+        <div class="about-card">❤️ <strong>Made with Love</strong></div>
+      </div>
+    </div>
+    <div class="about-content">
+      <p class="section-tag">Our Story</p>
+      <h2>Born from a Passion for Real Flavour</h2>
+      <p>VIBE started in a small kitchen in 2019 with one simple idea: drinks should taste like the real thing — not like a chemistry lab. We source our fruits, botanicals, and natural sweeteners from trusted farms worldwide.</p>
+      <p>Today we craft 12 flavours loved by thousands, all still made with the same obsessive attention to ingredients and taste that started it all.</p>
+      <ul class="about-list">
+        <li>✔ No artificial colours or preservatives</li>
+        <li>✔ Gluten-free &amp; vegan certified</li>
+        <li>✔ Carbon-neutral production by 2027</li>
+        <li>✔ 1% of profits to clean water initiatives</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header">
+      <p class="section-tag">Reviews</p>
+      <h2>What People Are Saying</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Berry Bliss is literally the best drink I've ever had. I order a case every week. My whole office is hooked."</p>
+        <div class="reviewer"><div class="avatar" style="background:#c94b4b">S</div><div><strong>Sarah K.</strong><span>London, UK</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Finally an energy drink that doesn't make me feel wired. Night Pulse gives me smooth focus for my gym sessions."</p>
+        <div class="reviewer"><div class="avatar" style="background:#302b63">M</div><div><strong>Marcus T.</strong><span>New York, US</span></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★☆</div>
+        <p>"Mint Cool is my summer essential. I've tried everything on the market and nothing comes close. Pure refreshment."</p>
+        <div class="reviewer"><div class="avatar" style="background:#11998e">L</div><div><strong>Layla R.</strong><span>Dubai, UAE</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="section-header">
+        <p class="section-tag">Say Hello</p>
+        <h2>Let's Talk Drinks</h2>
+        <p>Questions, partnerships, or just want to tell us your favourite flavour? We'd love to hear from you.</p>
+      </div>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <input type="text" placeholder="Subject" />
+        <textarea rows="5" placeholder="Your message..."></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-success" id="form-success">Thanks! We'll be in touch soon 🎉</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">VIBE<span>.</span></div>
+        <p>Taste the moment, every moment.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Sparkling</a></li>
+          <li><a href="#products">Still</a></li>
+          <li><a href="#products">Energy</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Twitter / X</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VIBE Drinks Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- CART TOAST -->
+  <div class="cart-toast" id="cart-toast">Added to cart ✓</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
